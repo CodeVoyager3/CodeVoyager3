@@ -1,136 +1,148 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Amritesh%20Kumar%20Rai&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Building%20things%20that%20matter%20%7C%20ML%20%C2%B7%20Full%20Stack%20%C2%B7%20Open%20Source&descAlignY=60&descSize=16&animation=fadeIn" width="100%"/>
-
-</div>
+<a href="https://amritesh.vercel.app">
+  <img src="./assets/banner.svg" width="100%" alt="Amritesh Kumar Rai — Full Stack, ML, Open Source" />
+</a>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1000&color=7C6EF7&center=true&vCenter=true&width=600&lines=Full+Stack+Dev+%7C+Next.js+%2B+React+%2B+Node.js;Building+EigenPlot+%E2%80%94+WebAssembly+%2B+WebGL;Interested+in+ML%2C+Computer+Vision+%26+GraphRAG;Open+Source+Contributor+%26+Hackathon+Builder)](https://git.io/typing-svg)
+<a href="https://amritesh.vercel.app">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2600&pause=900&color=A99CFF&center=true&vCenter=true&width=720&lines=Full+Stack+Dev+%7C+Next.js+%2B+React+%2B+Node.js;Building+EigenPlot+%E2%80%94+WebAssembly+%2B+WebGL;Multimodal+GraphRAG+for+codebase+intelligence;Open+Source+Contributor+%26+Hackathon+Builder" alt="Full Stack Dev · EigenPlot · GraphRAG · Open Source" />
+</a>
+
+<br />
+
+[![Profile Views](https://komarev.com/ghpvc/?username=CodeVoyager3&label=Profile+Views&color=5b4fcf&style=for-the-badge)](https://github.com/CodeVoyager3)
+[![GitHub followers](https://img.shields.io/github/followers/CodeVoyager3?label=Followers&style=for-the-badge&color=5b4fcf&labelColor=0f0c29)](https://github.com/CodeVoyager3?tab=followers)
+[![Hacktoberfest](https://img.shields.io/badge/Hacktoberfest%202025-Supercontributor-f2b45c?style=for-the-badge&labelColor=0f0c29)](https://holopin.io/@codevoyager3)
 
 </div>
 
-<br/>
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-<div align="center">
+### `$ whoami`
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amritesh-dev/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-7C6EF7?style=for-the-badge&logo=vercel&logoColor=white)](https://amritesh.vercel.app)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:amriteshkumarrai14@gmail.com)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/@Amritesh37151)
-
-</div>
-
----
-
-## ⚡ At a Glance
-
-```
- 🏆  1st Place — Duality Hackathon (Genesis × Duality AI × Google for Developers)
- 🥇  Top 20 / 1500+ Teams — HackIndia Spark 6 @ NIT Delhi
- 🧑‍💻  Full Stack Intern @ PlotArmour Studio — 40% API latency reduction
- 🌍  Hacktoberfest 2025 Supercontributor — 10+ merged PRs
-```
-
----
-
-## 🔨 What I'm Building
+I'm a **full-stack developer** who loves building things that sit at the edge of *math, graphics and AI*, from a WebAssembly graphing engine to a GraphRAG system that understands codebases. I ship at hackathons, contribute to open source, and enjoy the parts of software that get harder once the demo works.
 
 <table>
-<tr>
-<td width="50%">
-
-### 📈 EigenPlot *(in progress)*
-A high-performance web graphing calculator for the AI era — bridging natural language and math. Renders explicit/implicit equations, vector fields, and real-time calculus visualizations at **60+ FPS** via a hybrid **C++ → WebAssembly** compute engine and **WebGL** fragment shaders.
-
-`Next.js 16` `React 19` `WebAssembly` `WebGL` `Prisma` `Neon PostgreSQL` `Clerk`
-
-</td>
-<td width="50%">
-
-### 🧠 Engineering Intelligence Hub
-A **Multimodal GraphRAG** system for codebase intelligence. AST-aware parsing with Tree-sitter, hybrid retrieval via Neo4j + MongoDB Atlas Vector Search, LLM-synthesized citation-backed answers.
-
-`FastAPI` `Tree-sitter` `Neo4j` `MongoDB` `LLMs`
-
-</td>
-</tr>
+  <tr>
+    <td>🔭 <strong>Currently building</strong></td>
+    <td><strong>EigenPlot</strong>: a C++ → WebAssembly + WebGL graphing calculator for the AI era</td>
+  </tr>
+  <tr>
+    <td>🧠 <strong>Also building</strong></td>
+    <td><strong>Engineering Intelligence Hub</strong>: multimodal GraphRAG over codebases</td>
+  </tr>
+  <tr>
+    <td>💼 <strong>Experience</strong></td>
+    <td>Full Stack Intern @ PlotArmour Studio, cut API latency by 40%</td>
+  </tr>
+  <tr>
+    <td>🧪 <strong>Exploring</strong></td>
+    <td>Machine learning, computer vision, GraphRAG</td>
+  </tr>
+  <tr>
+    <td>📫 <strong>Reach me</strong></td>
+    <td><a href="mailto:amriteshkumarrai14@gmail.com">amriteshkumarrai14@gmail.com</a></td>
+  </tr>
 </table>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-## 🛠 Tech Stack
+### 🤝 Connect with me
 
-**Languages**
+<p align="center">
+  <a href="https://amritesh.vercel.app"><img src="https://img.shields.io/badge/Portfolio-amritesh.vercel.app-2d2766?style=for-the-badge&logo=vercel&logoColor=a99cff&labelColor=0f0c29" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/amritesh-dev/"><img src="https://img.shields.io/badge/LinkedIn-amritesh--dev-2d2766?style=for-the-badge&logo=linkedin&logoColor=a99cff&labelColor=0f0c29" alt="LinkedIn" /></a>
+  <a href="https://x.com/@Amritesh37151"><img src="https://img.shields.io/badge/X-@Amritesh37151-2d2766?style=for-the-badge&logo=x&logoColor=a99cff&labelColor=0f0c29" alt="X" /></a>
+  <a href="mailto:amriteshkumarrai14@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-2d2766?style=for-the-badge&logo=gmail&logoColor=f2b45c&labelColor=0f0c29" alt="Email" /></a>
+</p>
 
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-**Frontend**
+### 🗻 What I'm building
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=three.js&logoColor=white)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📈 EigenPlot <sub>(in progress)</sub></h4>
+      A high-performance web graphing calculator for the AI era, bridging natural language and math. Renders explicit and implicit equations, vector fields and real-time calculus visualizations at <strong>60+ FPS</strong> using a hybrid <strong>C++ → WebAssembly</strong> compute engine and <strong>WebGL</strong> fragment shaders.
+      <br /><br />
+      <code>Next.js 16</code> <code>React 19</code> <code>WebAssembly</code> <code>WebGL</code> <code>Prisma</code> <code>Neon PostgreSQL</code> <code>Clerk</code>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🧠 Engineering Intelligence Hub</h4>
+      A <strong>multimodal GraphRAG</strong> system for codebase intelligence. AST-aware parsing with Tree-sitter, hybrid retrieval over Neo4j and MongoDB Atlas Vector Search, and LLM-synthesized answers backed by citations.
+      <br /><br />
+      <code>FastAPI</code> <code>Tree-sitter</code> <code>Neo4j</code> <code>MongoDB</code> <code>LLMs</code>
+    </td>
+  </tr>
+</table>
 
-**Backend & ML**
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+### 🏅 The expedition so far
 
-**Databases & Infra**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=flat-square&logo=mongodb&logoColor=white)
-![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=flat-square&logo=neo4j&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=CodeVoyager3&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7C6EF7&icon_color=7C6EF7&text_color=c9d1d9&include_all_commits=true" />
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CodeVoyager3&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=7C6EF7&text_color=c9d1d9" />
-
-<br/>
-
-<img src="https://nirzak-streak-stats.vercel.app/?user=CodeVoyager3&theme=tokyonight&hide_border=true&background=0d1117&stroke=7C6EF7&ring=7C6EF7&fire=FF6B6B&currStreakLabel=7C6EF7" />
-
-</div>
-
----
-
-## 🏆 Hackathon Record
+<table>
+  <tr>
+    <td align="center" width="25%"><h3>1st</h3><sub>Duality Hackathon<br />Genesis × Duality AI × Google for Developers</sub></td>
+    <td align="center" width="25%"><h3>Top 20</h3><sub>HackIndia Spark 6 @ NIT Delhi<br />of 1500+ teams</sub></td>
+    <td align="center" width="25%"><h3>10+</h3><sub>merged PRs<br />Hacktoberfest 2025 Supercontributor</sub></td>
+    <td align="center" width="25%"><h3>−40%</h3><sub>API latency<br />PlotArmour Studio</sub></td>
+  </tr>
+</table>
 
 | 🏅 | Event | Result |
-|---|---|---|
-| 🥇 | Duality Hackathon — Genesis × Duality AI × Google for Developers | **1st Place** |
-| 🎯 | HackIndia Spark 6, NIT Delhi | **Top 20 / 1500+ Teams** |
-| 🥉 | Code Veda 2.0 — Geek Room @ ThoughtWorks Gurugram | **3rd Place** |
-| 🥈 | FOSS Forge 2025 — Team "Code Galacticos" | **2nd Place** |
-| 4️⃣ | Protex Hackathon — Protégé IGDTUW @ Microsoft Office, Noida | **4th / 2100+ Teams** |
-
----
+| :-: | :-- | :-- |
+| 🥇 | Duality Hackathon, Genesis × Duality AI × Google for Developers | **1st Place** |
+| 🎯 | HackIndia Spark 6, NIT Delhi | **Top 20 / 1500+ teams** |
+| 🥉 | Code Veda 2.0, Geek Room @ ThoughtWorks Gurugram | **3rd Place** |
+| 🥈 | FOSS Forge 2025 (Team "Code Galacticos") | **2nd Place** |
+| 4️⃣ | Protex Hackathon, Protégé IGDTUW @ Microsoft Office, Noida | **4th / 2100+ teams** |
 
 <div align="center">
 
 [![Hacktoberfest Badges](https://holopin.me/codevoyager3)](https://holopin.io/@codevoyager3)
 
-*Hacktoberfest 2025 Supercontributor — 10+ merged PRs into global open-source repos*
-
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+### 🧰 Languages and tools
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,python,ts,js,html,css&theme=dark" alt="C++, Python, TypeScript, JavaScript, HTML, CSS" /><br />
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,fastapi,tailwind,threejs&theme=dark" alt="React, Next.js, Node.js, FastAPI, Tailwind, Three.js" /><br />
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,neo4j,supabase,prisma,docker,opencv,sklearn,git&theme=dark" alt="PostgreSQL, MongoDB, Neo4j, Supabase, Prisma, Docker, OpenCV, scikit-learn, Git" />
+</p>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+### 📊 GitHub analytics
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" width="100%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=CodeVoyager3&theme=tokyonight" width="100%" alt="Profile details and contribution history" />
+
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=CodeVoyager3&theme=tokyonight" alt="Repositories per language" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=CodeVoyager3&theme=tokyonight" alt="GitHub statistics" />
+
+<img src="https://streak-stats.demolab.com?user=CodeVoyager3&background=0F0C29&border=2D2766&ring=A99CFF&fire=F2B45C&currStreakNum=EFEAFF&sideNums=EFEAFF&currStreakLabel=A99CFF&sideLabels=C9BFFF&dates=C9BFFF&border_radius=12" alt="Contribution streak" />
 
 </div>
+
+### 🐍 Contribution activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CodeVoyager3/CodeVoyager3/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CodeVoyager3/CodeVoyager3/output/github-snake.svg" />
+  <img width="100%" alt="Contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/CodeVoyager3/CodeVoyager3/output/github-snake-dark.svg" />
+</picture>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<div align="center">
+
+#### Thanks for stopping by. Let's build something worth exploring.
+
+</div>
+
+<img src="./assets/footer.svg" width="100%" alt="Mountains under a starry sky" />
