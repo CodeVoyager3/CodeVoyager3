@@ -2,7 +2,7 @@
 
 # Amritesh Kumar Rai
 
-**Software Engineer Intern Candidate · Backend, Node.js & GenAI**  
+**Backend, Node.js & GenAI**  
 B.Tech in Computer Science & Engineering (Class of 2028) · New Delhi, India
 
 [Portfolio](https://amritesh.vercel.app) · [LinkedIn](https://www.linkedin.com/in/amritesh-dev) · [GitHub](https://github.com/CodeVoyager3) · [amriteshkumarrai14@gmail.com](mailto:amriteshkumarrai14@gmail.com)
