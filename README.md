@@ -1,68 +1,77 @@
-<div align="center">
-
 # Amritesh Kumar Rai
 
-**Backend, Node.js & GenAI**  
-B.Tech in Computer Science & Engineering (Class of 2028) · New Delhi, India
+Full-stack AI engineer and computer science student in New Delhi, India.
 
-[Portfolio](https://amritesh.vercel.app) · [LinkedIn](https://www.linkedin.com/in/amritesh-dev) · [GitHub](https://github.com/CodeVoyager3) · [amriteshkumarrai14@gmail.com](mailto:amriteshkumarrai14@gmail.com)
+[Portfolio](https://amritesh.vercel.app) · [Résumé](https://amritesh.vercel.app/api/resume) · [LinkedIn](https://www.linkedin.com/in/amritesh-dev) · [X](https://x.com/Amritesh37151) · [Email](mailto:amriteshkumarrai14@gmail.com) · [Book a call](https://cal.com/amritesh-tricue/15min)
 
-</div>
+## Experience
 
----
+### [PlotArmour](https://www.plotarmour.in/)
 
-## Work Experience
+Web Development Intern, Feb 2026 – Present
 
-### **Web Development Intern** — [Plotarmour](https://www.plotarmour.in)
-`Feb 2026 – Present` · `New Delhi, India`  
-`Next.js` `Node.js` `TypeScript` `PostgreSQL` `Prisma` `Supabase` `Razorpay`
+I build the APIs and React interfaces for CarXen, an e-commerce platform for retail and wholesale, tied to a 32-module ERP console.
 
-- Built backend services and REST APIs for the dual-channel (B2B Wholesale + B2C Retail) **CarXen** commerce platform across **24 API routes**, **24 pages**, and **47 React components**, integrated in real time with a **32-module ERP console**.
-- Implemented secure payment and checkout workflows via **Razorpay + COD** with server-side total/GST validation, Google OAuth / Supabase JWT auth, granular ERP RBAC, and **100+ vehicle fitment** filtering.
-- Engineered **3 bulk data ingestion pipelines** (Factory Item Master sync, Custom Bulk Wizard with auto-save draft recovery, live CSV import) handling multi-colour variants, **3-tier packaging**, and per-SKU GST & B2B MOQ tier pricing.
-- Built a real-time **Storefront Studio CMS** with live `postMessage` iframe preview across desktop, tablet, and mobile for zero-code editing of hero sections, announcement coupons, dynamic FAQ cards, categories, and shipping rules.
+- **Storefront:** 24 pages, 24 API routes and 47 React components, in sync with the ERP console.
+- **Bulk listing:** Item Master sync, a bulk wizard that autosaves, and live CSV import with three-tier packaging and MOQ pricing.
+- **Studio CMS:** live preview on desktop, tablet and mobile. Heroes, coupons, FAQs and shipping rules change without code.
+- **Checkout:** Razorpay and COD with GST checked on the server, filters for 100+ vehicle fitments, and role-based access.
 
----
+## Projects
 
-## Technical Projects
+### EigenPlot
 
-### **Cortex**
-`Node.js` `TypeScript` `PostgreSQL` `Pinecone` `BullMQ` `Redis` `Tree-sitter`
+A graphing calculator that understands plain words, with a C++ engine running in the browser.
 
-- Built an AI-powered GitHub PR code review backend using **Tree-sitter AST parsers** across **4 languages** (JS, TS, Python, C++) to chunk code diffs at symbol level and trace 1st- and 2nd-order callers in a **PostgreSQL** dependency graph.
-- Designed a hybrid **GenAI / RAG pipeline** combining **Pinecone** vector search with relational call-graph queries to supply scoped context to a **Groq LLM** reviewer, posting severity-scored defect alerts and blast-radius reports on PRs.
-- Engineered a reliable async webhook backend on **BullMQ** and **Redis** with GitHub webhook ingestion, **HMAC SHA-256** verification, idempotent retries, and incremental AST re-indexing, paired with a Next.js dashboard.
+- A C++20 WebAssembly engine with its own bytecode compiler, drawing at 60 to 120 frames a second.
+- Plain-language input through Groq, answering in about 210 ms.
+- Saved graphs, sliders and shareable links.
 
-### **EigenPlot**
-`Next.js 16` `TypeScript` `PostgreSQL` `Prisma` `Groq LLM` `C++20` `WASM`
+Next.js, TypeScript, C++, WebAssembly, PostgreSQL · [Live](https://eigenplot.vercel.app/calculator) · [Code](https://github.com/CodeVoyager3/EigenPlot)
 
-- Shipped a full-stack **Next.js 16 + Prisma/PostgreSQL + Clerk** application integrating **Groq LLM** APIs for natural-language equation synthesis (**210 ms** latency), a 54-key scientific keypad, and debounced cloud persistence.
-- Engineered a **C++20 WebAssembly (SIMD128)** graphing engine with a **29-opcode bytecode compiler**, 4-level Interval-Arithmetic Quadtree Marching Squares solver, Dormand–Prince RK45, and Brent's method solvers.
-- Optimized client rendering via a zero-copy **Float32Array WASM** linear-memory bridge and `requestAnimationFrame` loop achieving **60–120 FPS** canvas throughput, click-to-pin coordinate inspection, and deflate-raw URL state sharing.
+### CORTEX
 
----
+Shows what a pull request can break before you merge it, by following every caller of the code it changes.
 
-## Technical Skills
+- Parses JavaScript, TypeScript, Python and C++ with Tree-sitter and keeps the call graph in PostgreSQL.
+- Combines that graph with Pinecone vector search, so the reviewer sees only the code that matters.
+- Handles GitHub webhooks through BullMQ and Redis, with signature checks and safe retries.
+
+TypeScript, Next.js, Express, PostgreSQL, Redis · [Live](https://cortex-ten-umber.vercel.app) · [Code](https://github.com/CodeVoyager3/CORTEX)
+
+### Built in a team
+
+| Project | Built for | What it does |
+| :-- | :-- | :-- |
+| Unified&nbsp;HRMS | MCD hackathon | Attendance, grievances and payroll for Delhi's municipal corporation |
+| [iTantra](https://github.com/helo-ayush/iTantra) | SIH&nbsp;2026 | SOS alerts and voice messages between phones without signal, in 10 languages |
+| MediChain | Code Veda 2.0 | Encrypted medical records that patients share on their own terms |
+| SatQuery&nbsp;AI | SIH&nbsp;2026 | Answers questions about satellite images in plain language |
+| [Krishi&nbsp;Rakshak](https://github.com/CodeVoyager3/Krishi-Rakshak) | Team project | A crop health app for farmers in six languages |
+
+SIH is the Smart India Hackathon. The first three have demo videos on the [projects page](https://amritesh.vercel.app/projects).
+
+## Skills
 
 | Area | Stack |
-| :--- | :--- |
-| **Languages** | TypeScript, JavaScript (ES6+), Python, C++20, C, SQL |
-| **Backend & APIs** | Node.js, Express.js, FastAPI, REST APIs, Prisma ORM, BullMQ, Razorpay, Webhooks |
-| **GenAI & LLMs** | LLM Integrations, Retrieval-Augmented Generation (RAG), LangChain, Pinecone, Groq API |
-| **Databases & Security** | PostgreSQL, MongoDB, Redis, Supabase, OAuth/JWT, RBAC, Clerk, HMAC SHA-256, Git |
-| **Frontend & Web** | Next.js, React.js, Tailwind CSS, WebAssembly (SIMD128), Progressive Web Apps (PWA) |
+| :-- | :-- |
+| Languages | TypeScript, JavaScript, Python, C++, C, SQL |
+| Backend | Node.js, Express, FastAPI, Prisma, BullMQ, REST APIs, webhooks |
+| AI | LLM integration, RAG, LangChain, Pinecone, Groq |
+| Data and security | PostgreSQL, MongoDB, Redis, Supabase, OAuth, JWT, RBAC, Clerk |
+| Frontend | React, Next.js, Tailwind CSS, WebAssembly |
 
----
+## Hackathons
+
+| Event | Result | Host | Date |
+| :-- | :-- | :-- | :-- |
+| [Code Veda 2.0](https://www.linkedin.com/posts/amritesh-dev_hackathon-codeveda-adgips-activity-7449869015495368705-3TH-) | 3rd&nbsp;place | ThoughtWorks, Gurugram | Apr&nbsp;2026 |
+| [ProTeX](https://www.linkedin.com/posts/amritesh-dev_hackathon-protex-igdtuw-activity-7447341931199868928-ybX0) | 4th&nbsp;place | IGDTUW, Microsoft | Apr&nbsp;2026 |
+| [Duality Hackathon](https://www.linkedin.com/posts/amritesh-dev_activity-7415076756770095104-9nYJ) | 1st&nbsp;place | Duality AI, Google for Developers | Jan&nbsp;2026 |
+| [FOSS Forge](https://www.linkedin.com/posts/amritesh-dev_git-opensource-foss-activity-7385023711612968960-YEmm) | 2nd&nbsp;place | Elysian, GGSIPU | Oct&nbsp;2025 |
 
 ## Education
 
-**Maharaja Agrasen Institute of Technology (MAIT), GGSIPU** — New Delhi, India  
-*B.Tech in Computer Science & Engineering* · **CGPA: 8.74 / 10.0** · `Aug 2024 – May 2028 (Expected)`
+### Maharaja Agrasen Institute of Technology, GGSIPU
 
----
-
-## Achievements
-
-- 🥇 **1st Place — Duality Hackathon** *(Genesis × Duality AI × Google for Developers)*: Won 1st place in a 24-hour build sprint.
-- 🥈 **2nd Place — FOSS Forge** *(Oct 2025)*: Awarded INR 5,000 prize, outperforming 50+ competing engineering teams.
-- 🥉 **3rd Place — Code Veda 2.0** *(Geek Room ADGIPS)*: Podium finish at the ThoughtWorks Gurugram Grand Finale.
+B.Tech in Computer Science and Engineering, Aug 2024 – May 2028 (expected). CGPA 8.74 out of 10.
